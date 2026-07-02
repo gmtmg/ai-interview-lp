@@ -82,7 +82,6 @@
     <section class="min-h-screen flex flex-col justify-center items-center text-center px-4 pt-16 pb-12 relative overflow-hidden">
         <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-purple-600/20 rounded-full blur-3xl -z-10"></div>
         
-        <!-- さりげなくスタイリッシュなラベルデザイン -->
         <div class="flex items-center justify-center gap-3 mb-8 opacity-80">
             <span class="w-8 md:w-16 h-[1px] bg-gradient-to-r from-transparent to-cyan-500/50"></span>
             <span class="font-orbitron text-[10px] md:text-xs tracking-[0.4em] text-cyan-300/80 uppercase font-medium">
@@ -91,10 +90,10 @@
             <span class="w-8 md:w-16 h-[1px] bg-gradient-to-l from-transparent to-cyan-500/50"></span>
         </div>
         
-        <!-- 文字を細く（font-medium/font-normalへ変更）し、スタイリッシュさを強調 -->
         <h1 class="text-4xl md:text-6xl lg:text-7xl font-medium tracking-wide mb-6 leading-tight">
             面接は、<br class="md:hidden">もっと自由だ。<br>
-            <span class="neon-text-clear text-5xl md:text-7xl lg:text-8xl block mt-4 font-bold tracking-widest">
+            <!-- ここを変更: whitespace-nowrapを追加し、スマホ時の文字サイズとトラッキングを微調整 -->
+            <span class="neon-text-clear text-[2rem] sm:text-5xl md:text-7xl lg:text-8xl block mt-4 font-bold tracking-wider sm:tracking-widest whitespace-nowrap">
                 AIスマート面接
             </span>
         </h1>
@@ -114,7 +113,7 @@
             <div class="mt-10 flex flex-col md:flex-row flex-wrap justify-center gap-4 text-sm font-medium w-full">
                 <div class="tech-chip flex items-center gap-3 px-5 py-3 rounded-lg shadow-[0_0_15px_rgba(168,85,247,0.15)] hover:border-purple-400/50 hover:shadow-[0_0_20px_rgba(168,85,247,0.3)]">
                     <svg class="w-5 h-5 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M18.364 18.364A9 9 0 005.636 5.636m12.728 12.728A9 9 0 015.636 5.636m12.728 12.728L5.636 5.636"></path></svg>
-                    <span class="text-gray-200 tracking-wide text-sm font-medium">録画されません</span>
+                    <span class="text-gray-200 tracking-wide text-sm font-medium">お試し面接は録画されません</span>
                 </div>
                 <div class="tech-chip flex items-center gap-3 px-5 py-3 rounded-lg shadow-[0_0_15px_rgba(6,182,212,0.15)] hover:border-cyan-400/50 hover:shadow-[0_0_20px_rgba(6,182,212,0.3)]">
                     <svg class="w-5 h-5 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>
@@ -133,9 +132,9 @@
         <div class="glass-card rounded-2xl p-8 md:p-10 border-l-2 border-l-cyan-400 bg-gradient-to-r from-purple-900/40 to-transparent flex flex-col md:flex-row items-center gap-8 shadow-[0_10px_30px_rgba(0,0,0,0.3)]">
             <div class="w-16 h-16 md:w-20 md:h-20 shrink-0 bg-cyan-500/10 rounded-full flex items-center justify-center border border-cyan-400/30 relative overflow-hidden">
                 <div class="absolute inset-0 bg-cyan-400/20 animate-pulse"></div>
+                <!-- ここを変更: 目のアイコンから、安心感のある「人」のアイコンに変更 -->
                 <svg class="w-8 h-8 md:w-10 md:h-10 text-cyan-400 relative z-10" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path>
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path>
                 </svg>
             </div>
             <div>
@@ -144,7 +143,7 @@
                 </h3>
                 <p class="text-sm md:text-base text-gray-300 leading-relaxed font-light">
                     AIが面接を行うのは、あくまで「あなたの緊張を解き、自分のペースで話してもらうため」です。AIが合否を決めることはありません。
-                    <span class="text-purple-300 font-medium border-b border-purple-500/50">最終的には、採用担当者がAIのサポートデータを元に、人の目でしっかりと確認・評価します。</span>対面面接と変わらない、温かくて正当なジャッジを行いますのでご安心ください。
+                    <span class="text-purple-300 font-medium border-b border-purple-500/50">最終的には、採用担当者がAIのサポートデータを元に、しっかりと確認・評価します。</span>対面面接と変わらない、温かくて正当なジャッジを行いますのでご安心ください。
                 </p>
             </div>
         </div>
@@ -243,7 +242,7 @@
             <div class="mt-12 flex flex-col md:flex-row flex-wrap justify-center gap-4 text-sm font-medium w-full opacity-80">
                 <div class="tech-chip flex items-center gap-3 px-5 py-3 rounded-lg border-purple-500/20">
                     <svg class="w-5 h-5 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M18.364 18.364A9 9 0 005.636 5.636m12.728 12.728A9 9 0 015.636 5.636m12.728 12.728L5.636 5.636"></path></svg>
-                    <span class="text-gray-200 tracking-wide text-sm font-medium">録画されません</span>
+                    <span class="text-gray-200 tracking-wide text-sm font-medium">お試し面接は録画されません</span>
                 </div>
                 <div class="tech-chip flex items-center gap-3 px-5 py-3 rounded-lg border-cyan-500/20">
                     <svg class="w-5 h-5 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>
